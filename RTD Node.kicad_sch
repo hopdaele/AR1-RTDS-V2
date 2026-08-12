@@ -6071,6 +6071,17 @@
 				)
 			)
 		)
+		(property "MPN" "AO3400A"
+			(at 146.05 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "338d6ca7-9851-4983-b989-e2af68233cfc")
 		)
@@ -6788,7 +6799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Pin:Pin_D1.0mm_L10.0mm_LooseFit"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 127 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7378,7 +7389,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 33.02 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7497,6 +7508,17 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 208.28 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3400A"
 			(at 208.28 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8261,6 +8283,17 @@
 				)
 			)
 		)
+		(property "MPN" "MCP4725"
+			(at 106.68 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "63406f7c-496f-4ad5-b5a4-6ca1600ffb0d")
 		)
@@ -8348,6 +8381,17 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3400A"
 			(at 146.05 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -8620,6 +8664,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 257.81 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "430450812"
 			(at 257.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9111,7 +9166,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "6.8k"
 			(at 33.02 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10158,6 +10213,17 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "MPN" "430450612"
+			(at 29.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "5"
