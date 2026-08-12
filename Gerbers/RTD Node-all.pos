@@ -1,0 +1,41 @@
+### Footprint positions - created on 2026-08-12T15:08:05 ###
+### Printed by KiCad version 10.0.1
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                   Package                                                             PosX       PosY       Rot  Side
+                                                                                                148.5200   -88.8895    0.0000  top
+                                                                                                190.5000   -48.8895    0.0000  top
+                                                                                                148.5200   -48.8895    0.0000  top
+A1        Arduino_Nano_v2.x     Arduino_Nano_WithMountingHoles                                  172.1470   -87.5895  180.0000  top
+C1        C                     C_0402_1005Metric                                               154.3781   -86.6606   90.0000  top
+C2        C                     C_0402_1005Metric                                               174.3500   -78.7000  -90.0000  top
+C3        100nF                 C_0402_1005Metric                                               150.0500   -72.9500  -90.0000  top
+D1        LED                   LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder                   178.5925   -72.8500  180.0000  top
+D2        LED                   LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder                   178.4075   -66.1000  180.0000  top
+D3        LED                   LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder                   178.4375   -59.6000  180.0000  top
+D4        LED                   LED_0201_0603Metric_Pad0.64x0.40mm_HandSolder                   179.8020   -82.4930  180.0000  top
+J2        Screw_Terminal_01x02  TerminalBlock_Phoenix_MKDS-1-2-3.81_1x02_P3.81mm_Horizontal     176.8400   -87.5000    0.0000  top
+J3        Screw_Terminal_01x02  TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal   184.9450   -50.4275  180.0000  top
+J5        430450612             CONN_SD-43045-005_06_MOL                                        148.1130   -60.8916  -90.0000  top
+Q1        AO3400A               SOT-23                                                          179.7000   -75.4500    0.0000  top
+Q2        AO3400A               SOT-23                                                          179.0500   -62.2000    0.0000  top
+Q3        AO3400A               SOT-23                                                          179.5000   -68.7000    0.0000  top
+R1        R                     R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     174.5500   -51.3975  -90.0000  top
+R2        R                     R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     174.5500   -54.0025  -90.0000  top
+R3        1k                    R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.5525   -72.8500    0.0000  top
+R4        1k                    R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.3675   -66.1000    0.0000  top
+R5        1k                    R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.3975   -59.6000    0.0000  top
+R6        1k                    R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     177.5370   -82.5430    0.0000  top
+R7        10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     152.8500   -73.2500   90.0000  top
+R8        10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     154.6000   -72.6975   90.0000  top
+R9        10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     145.1721   -71.1515   90.0000  top
+R12       10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.5500   -74.4660    0.0000  top
+R15       330                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.5500   -76.4560    0.0000  top
+R18       10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.4315   -67.6810    0.0000  top
+R19       330                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.4315   -68.9810    0.0000  top
+R20       10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.5077   -61.2212    0.0000  top
+R21       330                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     175.5077   -63.2112    0.0000  top
+R22       10k                   R_0402_1005Metric_Pad0.72x0.64mm_HandSolder                     183.3775   -77.5380  180.0000  top
+TP1       TestPoint             TestPoint_Pad_D1.5mm                                            147.5000   -70.5000    0.0000  top
+U1        MCP4725xxx-xCH        SOT-23-6                                                        151.6500   -70.2375    0.0000  top
+## End
